@@ -105,3 +105,108 @@ with</strong> the new item's ID. This allows chaining of forms from item creatio
 </tr>
 </tbody>
 </table>
+
+### Utilities
+<table>
+<tbody>
+<tr>
+<th>Function Name</th>
+<th>Short Description</th>
+<th>Introduced</th>
+<th>SharePoint 2010</th>
+</tr>
+<tr>
+<td><strong><a href="/wikipage?title=$().SPServices.SPGetCurrentSite&amp;referringTitle=Documentation">$().SPServices.SPGetCurrentSite</a></strong></td>
+<td>This utility function, which is also publicly available, simply returns the current site's URL. It mirrors the functionality of the WebUrlFromPageUrl operation.</td>
+<td><a href="http://spservices.codeplex.com/releases/view/31793">0.2.4</a></td>
+<td><a href="http://spservices.codeplex.com/wikipage?title=Glossary#Certification"><img style="border-style:none" alt="Certified for SharePoint 2010" src="http://www.sympraxisconsulting.com/SPServices/sm_certified.jpg" title="Certified for SharePoint 2010"></a></td>
+</tr>
+<tr>
+<td><strong><a href="/wikipage?title=$().SPServices.SPDebugXMLHttpResult&amp;referringTitle=Documentation">$().SPServices.SPDebugXMLHttpResult</a></strong></td>
+<td>This function displays the XMLHttpResult from an Ajax call formatted for easy debugging. You can call it manually as part of your completefunc.</td>
+<td><a href="http://spservices.codeplex.com/Release/ProjectReleases.aspx?ReleaseId=32949">0.2.10</a></td>
+<td><img style="border-style:none" alt="Certified for SharePoint 2010" src="http://www.sympraxisconsulting.com/SPServices/sm_certified.jpg" title="Certified for SharePoint 2010"></td>
+</tr>
+<tr>
+<td><strong><a href="/wikipage?title=$().SPServices.SPGetCurrentUser&amp;referringTitle=Documentation">$().SPServices.SPGetCurrentUser</a></strong></td>
+<td>This function returns information about the current user. It is based on an insightful trick from Einar Otto Stangvik (see
+<a href="/wikipage?title=Credits&amp;referringTitle=Documentation">Credits</a>).</td>
+<td><a href="http://spservices.codeplex.com/Release/ProjectReleases.aspx?ReleaseId=33657">0.3.1</a></td>
+<td><img style="border-style:none" alt="Certified for SharePoint 2010" src="http://www.sympraxisconsulting.com/SPServices/sm_certified.jpg" title="Certified for SharePoint 2010"></td>
+</tr>
+<tr>
+<td><strong><a href="/wikipage?title=$().SPServices.SPGetLastItemId&amp;referringTitle=Documentation">$().SPServices.SPGetLastItemId</a></strong></td>
+<td>Function to return the ID of the last item created on a list by a specific user. Useful for maintaining parent/child relationships.</td>
+<td><a href="http://spservices.codeplex.com/Release/ProjectReleases.aspx?ReleaseId=34458">0.4.0</a></td>
+<td><img style="border-style:none" alt="Certified for SharePoint 2010" src="http://www.sympraxisconsulting.com/SPServices/sm_certified.jpg" title="Certified for SharePoint 2010"></td>
+</tr>
+<tr>
+<td><strong><a href="/wikipage?title=$().SPServices.SPGetDisplayFromStatic&amp;referringTitle=Documentation">$().SPServices.SPGetDisplayFromStatic</a></strong></td>
+<td>This function returns the <a href="/wikipage?title=Glossary&amp;referringTitle=Documentation&amp;ANCHOR#DisplayName">
+DisplayName</a> for a column based on the <a href="/wikipage?title=Glossary&amp;referringTitle=Documentation&amp;ANCHOR#StaticName">
+StaticName</a>.</td>
+<td><a href="http://spservices.codeplex.com/Release/ProjectReleases.aspx?ReleaseId=34458">0.4.0</a></td>
+<td><img style="border-style:none" alt="Certified for SharePoint 2010" src="http://www.sympraxisconsulting.com/SPServices/sm_certified.jpg" title="Certified for SharePoint 2010"></td>
+</tr>
+<tr>
+<td><strong><a href="/wikipage?title=$().SPServices.SPGetStaticFromDisplay&amp;referringTitle=Documentation">$().SPServices.SPGetStaticFromDisplay</a></strong></td>
+<td>This function returns the <a href="/wikipage?title=Glossary&amp;referringTitle=Documentation&amp;ANCHOR#StaticName">
+StaticName</a> for a column based on the <a href="/wikipage?title=Glossary&amp;referringTitle=Documentation&amp;ANCHOR#DisplayName">
+DisplayName</a>.</td>
+<td><a href="http://spservices.codeplex.com/releases/view/42672">0.5.4</a></td>
+<td><img style="border-style:none" alt="Certified for SharePoint 2010" src="http://www.sympraxisconsulting.com/SPServices/sm_certified.jpg" title="Certified for SharePoint 2010"></td>
+</tr>
+<tr>
+<td><strong><a href="/wikipage?title=$().SPServices.SPScriptAudit&amp;referringTitle=Documentation">$().SPServices.SPScriptAudit</a></strong></td>
+<td>The SPScriptAudit function allows you to run an auditing report showing where scripting is in use in a site.</td>
+<td><a href="http://spservices.codeplex.com/Release/ProjectReleases.aspx?ReleaseId=37505">0.4.8</a></td>
+<td><img style="border-style:none" alt="Certified for SharePoint 2010" src="http://www.sympraxisconsulting.com/SPServices/sm_certified.jpg" title="Certified for SharePoint 2010"></td>
+</tr>
+<tr>
+<td><strong><a href="/wikipage?title=$().SPServices.SPGetQueryString&amp;referringTitle=Documentation">$().SPServices.SPGetQueryString</a></strong></td>
+<td>The SPGetQueryString function returns an array containing the Query String parameters and their values.</td>
+<td><a href="http://spservices.codeplex.com/Release/ProjectReleases.aspx?ReleaseId=40011">0.5.1</a></td>
+<td><img style="border-style:none" alt="Certified for SharePoint 2010" src="http://www.sympraxisconsulting.com/SPServices/sm_certified.jpg" title="Certified for SharePoint 2010"></td>
+</tr>
+<tr>
+<td><strong><a href="http://spservices.codeplex.com/wikipage?title=$().SPServices.SPListNameFromUrl">$().SPServices.SPListNameFromUrl</a></strong></td>
+<td>Returns the current list's GUID *if* called in the context of a list, meaning that the URL is within the list, like /DocLib or /Lists/ListName.</td>
+<td><a href="http://spservices.codeplex.com/releases/view/47136">0.5.7</a></td>
+<td><img style="border-style:none" alt="Certified for SharePoint 2010" src="http://www.sympraxisconsulting.com/SPServices/sm_certified.jpg" title="Certified for SharePoint 2010"></td>
+</tr>
+<tr>
+<td><strong><a href="http://spservices.codeplex.com/wikipage?title=$().SPFilterNode">$().SPFilterNode</a></strong></td>
+<td>Can be used to find namespaced elements in returned XML, such as rs:data or z:row from GetListItems.</td>
+<td><a href="http://spservices.codeplex.com/releases/view/68781">0.7.0</a></td>
+<td><img style="border-style:none" alt="Certified for SharePoint 2010" src="http://www.sympraxisconsulting.com/SPServices/sm_certified.jpg" title="Certified for SharePoint 2010"></td>
+</tr>
+<tr>
+<td><strong><a href="/wikipage?title=%24%28%29.SPXmlToJson" title="SPXmlToJson">$().SPXmlToJson</a></strong></td>
+<td>SPXmlToJson is a function to convert XML data into JSON for client-side processing.</td>
+<td><a href="http://spservices.codeplex.com/releases/view/77486" title="0.7.1">0.7.1</a></td>
+<td><img style="border-style:none" alt="Certified for SharePoint 2010" src="http://www.sympraxisconsulting.com/SPServices/sm_certified.jpg" title="Certified for SharePoint 2010"></td>
+</tr>
+<tr>
+<td><strong><a href="/wikipage?title=$().SPServices.SPConvertDateToISO">$().SPServices.SPConvertDateToISO</a></strong></td>
+<td>Convert a JavaScript date to the ISO 8601 format required by SharePoint to update list items.</td>
+<td><a href="/releases/view/92552" title="2013.01">2013.01</a></td>
+<td><img style="border-style:none" alt="Certified for SharePoint 2010" src="http://www.sympraxisconsulting.com/SPServices/sm_certified.jpg" title="Certified for SharePoint 2010"></td>
+</tr>
+<tr>
+<td><strong><a href="https://spservices.codeplex.com/wikipage?title=$().SPServices.SPGetListItemsJson">$().SPServices.SPGetListItemsJson</a></strong></td>
+<td>SPGetListItemsJson combines several SPServices capabilities into one powerful function. By calling
+<a target="_blank" href="http://msdn.microsoft.com/en-us/library/lists.lists.getlistitemchangessincetoken(v=office.12).aspx">
+GetListItemChangesSinceToken</a>, parsing the list schema, and passing the resulting mapping and data to
+<a target="_blank" href="https://spservices.codeplex.com/wikipage?title=%24%28%29.SPXmlToJson">
+SPXmlToJson</a> automagically, we have a one-stop shop for retrieving SharePoint list data in JSON format. No manual mapping required!</td>
+<td><a href="https://spservices.codeplex.com/releases/view/116626">2014.01</a></td>
+<td><img style="border-style:none" alt="Certified for SharePoint 2010" src="http://www.sympraxisconsulting.com/SPServices/sm_certified.jpg" title="Certified for SharePoint 2010"></td>
+</tr>
+<tr>
+<td><strong><a href="https://spservices.codeplex.com/wikipage?title=%24%28%29.SPServices.SPDropdownCtl">$().SPServices.SPDropdownCtl</a></strong></td>
+<td>The function finds a dropdown in a form based on the name of the column (either the DisplayName or the StaticName) and returns an object you can use in your own functions.</td>
+<td><a href="https://spservices.codeplex.com/releases/view/116626">2014.01</a></td>
+<td><img style="border-style:none" alt="Certified for SharePoint 2010" src="http://www.sympraxisconsulting.com/SPServices/sm_certified.jpg" title="Certified for SharePoint 2010"></td>
+</tr>
+</tbody>
+</table>
