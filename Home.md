@@ -25,6 +25,7 @@ You could see complete documentation on [CodePlex](http://spservices.codeplex.co
 <td>N/A</td>
 </tr>
 </table>
+
 ### Form Enhancements/Assistance
 <table>
 <tbody>
@@ -35,7 +36,7 @@ You could see complete documentation on [CodePlex](http://spservices.codeplex.co
 <th>SharePoint 2010</th>
 </tr>
 <tr>
-<td><strong><a href="/wikipage?title=$().SPServices.SPCascadeDropdowns&amp;referringTitle=Documentation">$().SPServices.SPCascadeDropdowns</a></strong></td>
+<td><strong><a href="https://github.com/sympmarc/SPServices/wiki/SPCascadeDropdowns">$().SPServices.SPCascadeDropdowns</a></strong></td>
 <td>This is the first function we implemented which allows you to take advantage of the Web Services calls in a meaningful way. It allows you to easily set up cascading dropdowns on a list form. (What we mean by cascading dropdowns is the situation where the
  available options for one column depend on the value you select in another column.)</td>
 <td><a href="http://spservices.codeplex.com/Release/ProjectReleases.aspx?ReleaseId=31946">0.2.6</a></td>
